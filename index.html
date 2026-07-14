@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STARLATTEJP</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+color:#111;
+}
+
+header{
+background:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 10px rgba(0,0,0,.05);
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:26px;
+font-weight:bold;
+}
+
+nav a{
+text-decoration:none;
+color:#111;
+margin-left:20px;
+font-weight:600;
+}
+
+.hero{
+padding:80px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.hero p{
+color:#666;
+margin-bottom:30px;
+}
+
+.btn{
+background:#111;
+color:white;
+padding:15px 35px;
+border-radius:50px;
+text-decoration:none;
+display:inline-block;
+}
+
+.store{
+padding:50px 20px;
+}
+
+.store h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+gap:15px;
+max-width:900px;
+margin:auto;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.05);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+footer{
+margin-top:60px;
+padding:25px;
+text-align:center;
+background:#111;
+color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+STARLATTEJP
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Order</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Personal Shopper From Japan 🇯🇵</h1>
+
+<p>Belanja barang Jepang jadi lebih mudah.</p>
+
+<a class="btn" href="#">
+Order Sekarang
+</a>
+
+</section>
+
+<section class="store">
+
+<h2>Shop by Store</h2>
+
+<div class="grid">
+
+<div class="card">🛒<br><br>Don Quijote</div>
+
+<div class="card">💄<br><br>Matsumoto Kiyoshi</div>
+
+<div class="card">👕<br><br>Uniqlo</div>
+
+<div class="card">👖<br><br>GU</div>
+
+<div class="card">🎀<br><br>Sanrio</div>
+
+<div class="card">🍫<br><br>Snack Jepang</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 STARLATTEJP
+
+</footer>
+
+</body>
+</html>
